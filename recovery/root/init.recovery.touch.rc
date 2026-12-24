@@ -149,6 +149,7 @@ on boot
 	chown system /sys/class/vts/vivo_ts_second/status/proximity
 	chown system /sys/class/vts/vivo_ts_second/status/rotation
 	chown system /sys/class/vts/vivo_ts_second/status/virt_prox_enable
+	setprop ro.vendor.vivo.product.model PD2036F_EX
 	start touchupdate
 
 service touchupdate /system/bin/vts_app_recovery --update
